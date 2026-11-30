@@ -472,8 +472,10 @@ function prospect() {
           <div class="field"><label>Nicho</label>
             <select class="input" id="p-niche"><option value="">Automático (el de mayor potencial)</option>
               ${niches.map((n) => `<option value="${attr(n.id)}" ${d.niche === n.id ? 'selected' : ''}>${nichePotential(n)}/100 · ${esc(n.name)}</option>`).join('')}
+              <option value="__related" ${d.niche === '__related' ? 'selected' : ''} ${d.serviceFocus ? '' : 'disabled'}>★ Todos los nichos relacionados con el producto elegido</option>
               <option value="__custom" ${d.niche === '__custom' ? 'selected' : ''}>Otro nicho (escribirlo)…</option>
             </select>
+            <div class="help" id="p-niche-help"></div>
             <input class="input" id="p-custom" placeholder="Ej: bridal boutiques, dermatology clinics…" value="${attr(d.customNiche)}" style="display:${d.niche === '__custom' ? 'block' : 'none'}" />
           </div>
           <div class="field"><label>Servicio / producto a vender</label>
@@ -517,11 +519,33 @@ function prospect() {
     </div>`;
 
   const $ = (id) => view.querySelector(id);
+  // Vista previa de la búsqueda por nichos relacionados: qué nichos entran y cuántos leads se piden en cada uno.
+  let relatedSeq = 0;
+  const relatedSide = async () => {
+    const seq = ++relatedSeq;
+    const box = $('#p-side');
+    box.innerHTML = `<h3>${icon('trend')} Nichos relacionados</h3><div class="small muted">Calculando…</div>`;
+    try {
+      const r = await api(`/api/related-niches?service=${encodeURIComponent(d.serviceFocus)}&count=${d.count}`);
+      if (seq !== relatedSeq || d.niche !== '__related') return;
+      box.innerHTML = `<h3>${icon('trend')} ${r.niches.length} nichos relacionados</h3>
+        <div class="small muted" style="margin-bottom:8px">Los ${d.count} leads se reparten según qué tanto encaja el producto en cada nicho, con al menos 1 por nicho cuando alcanza.${r.capped ? ` Este producto aplica a ${r.total} nichos: se usan los ${r.niches.length} de mayor potencial.` : ''}</div>
+        <div class="stack small" style="gap:2px">${r.niches.map((x) => `<div class="row between" style="padding:5px 0;border-top:1px dashed var(--line)"><span><b style="color:${closenessColor(x.potential ?? 0)}">${x.potential ?? '—'}</b> · ${esc(x.name)}</span><span class="badge" title="Leads objetivo en este nicho">${x.quota}</span></div>`).join('')}</div>`;
+    } catch (err) {
+      if (seq === relatedSeq) box.innerHTML = `<h3>${icon('trend')} Nichos relacionados</h3><div class="small" style="color:var(--bad, #ff6b6b)">${esc(err.message)}</div>`;
+    }
+  };
   const side = () => {
-    const nid = d.niche && d.niche !== '__custom' ? d.niche : '';
+    // El ámbito "relacionados" solo existe si hay un producto elegido.
+    if (!d.serviceFocus && d.niche === '__related') { d.niche = ''; $('#p-niche').value = ''; }
+    const optRelated = $('#p-niche').querySelector('option[value="__related"]');
+    if (optRelated) optRelated.disabled = !d.serviceFocus;
+    $('#p-niche-help').textContent = d.niche === '__related' ? 'Se buscará en todos los nichos donde encaja este producto, sin tener que lanzarlos uno por uno.' : (d.serviceFocus ? '' : 'Elige un producto para poder buscar en todos sus nichos relacionados.');
+    const nid = d.niche && d.niche !== '__custom' && d.niche !== '__related' ? d.niche : '';
     const n = nicheById(nid);
     const svc = state.config.services.items.find((x) => x.id === d.serviceFocus);
     $('#p-service-help').textContent = svc ? svc.oneLiner : '';
+    if (d.niche === '__related') { relatedSide(); return; }
     $('#p-side').innerHTML = n ? `<h3>${icon('trend')} ${esc(n.name)}</h3>
       <div class="stack small">
         <div class="row" style="gap:10px">${potentialRing(nichePotential(n), 52)}<div>${stars(n.priority)}<div class="muted">crecimiento ${esc(growthLabel(n.growth))}</div></div></div>
@@ -550,15 +574,20 @@ function prospect() {
     e.target.classList.toggle('on');
   });
   $('#p-cities').addEventListener('input', (e) => { d.cities = e.target.value; });
-  $('#p-count').addEventListener('input', (e) => { d.count = Number(e.target.value); $('#p-count-v').textContent = d.count; });
+  $('#p-count').addEventListener('input', (e) => {
+    d.count = Number(e.target.value); $('#p-count-v').textContent = d.count;
+    if (d.niche === '__related') { clearTimeout(ui.relatedTimer); ui.relatedTimer = setTimeout(relatedSide, 200); }
+  });
   $('#p-min').addEventListener('input', (e) => { d.minEmployees = Number(e.target.value) || 1; });
   $('#p-chains').addEventListener('change', (e) => { d.excludeChains = e.target.checked; });
   $('#p-phone').addEventListener('change', (e) => { d.requirePhone = e.target.checked; });
   $('#p-extra').addEventListener('input', (e) => { d.extra = e.target.value; });
 
   const params = () => {
+    const related = d.niche === '__related' && d.serviceFocus;
     const p = {
-      niche: d.niche === '__custom' ? d.customNiche.trim() : d.niche || undefined,
+      niche: related ? undefined : d.niche === '__custom' ? d.customNiche.trim() : d.niche || undefined,
+      nicheScope: related ? 'related' : undefined,
       serviceFocus: d.serviceFocus || undefined,
       states: d.states.length ? d.states : undefined,
       cities: d.cities.split(',').map((c) => c.trim()).filter(Boolean),
@@ -674,7 +703,7 @@ function paramsSummary(r) {
   const p = r.params || {};
   if (r.type === 'call-prep') return p.business || p.leadId;
   if (r.type === 'niches') return 'Análisis de mercado';
-  return [p.niche ? nicheName(p.niche) : 'Nicho automático', p.serviceFocus && serviceName(p.serviceFocus), p.states?.join(', '), p.cities?.join(', '), `${p.count || 10} leads`].filter(Boolean).join(' · ');
+  return [p.niches?.length ? `${p.niches.length} nichos relacionados` : p.niche ? nicheName(p.niche) : 'Nicho automático', p.serviceFocus && serviceName(p.serviceFocus), p.states?.join(', '), p.cities?.join(', '), `${p.count || 10} leads`].filter(Boolean).join(' · ');
 }
 const runStatus = (s) => ({
   running: '<span class="row small" style="color:var(--lime)"><span class="pulse"></span> En curso</span>',

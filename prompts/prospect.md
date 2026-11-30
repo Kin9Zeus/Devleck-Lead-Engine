@@ -14,6 +14,7 @@ Los parámetros de esta búsqueda vienen en el mensaje (JSON o texto libre). Cam
 | Campo | Significado | Si falta |
 |---|---|---|
 | `niche` | id de `config/niches.json` o un nicho libre (ej. "bridal boutiques") | Elige el nicho activo de mayor prioridad que encaje con `serviceFocus`, o el de mayor `opportunityScore` en `workspace/niche-insights.json` |
+| `nicheScope` / `niches` / `nicheQuotas` | `nicheScope: "related"` = buscar en todos los nichos relacionados con `serviceFocus`; `niches` son los ids y `nicheQuotas` los leads objetivo por nicho (ver «Búsqueda en varios nichos») | — (un solo nicho) |
 | `serviceFocus` | id del servicio/producto a vender (ej. `ai-jewelry-design-studio`) | Recomienda el que mejor encaje con cada negocio |
 | `states` / `cities` | Territorio | Usa el territorio del trabajador (`brief`); si no hay, elige 2–3 metros grandes con alta densidad del nicho |
 | `count` | Nº de leads a entregar | 10 |
@@ -58,6 +59,18 @@ Fuentes que funcionan (combínalas):
   (usa otro servicio, ej. `ai-adoption-training`). Los agentes inmobiliarios no modelan: para ese lado busca constructores y
   desarrolladores. Contacta al socio principal o al líder BIM; el tamaño ideal es 3–60 personas.
 
+### Búsqueda en varios nichos (`nicheScope: "related"`)
+
+Si los parámetros traen `niches` (lista de ids) y `nicheQuotas` (leads objetivo por nicho), la búsqueda cubre **todos los
+nichos relacionados con el producto `serviceFocus`** en una sola ejecución:
+- Trabaja nicho por nicho en el orden dado (de mayor a menor relevancia) y guarda lotes por nicho.
+- Cada lead lleva en `business.niche` el id del nicho real del negocio, y el servicio principal es `serviceFocus`.
+- Las cuotas son metas: si un nicho no da candidatos de calidad en el territorio, pasa lo que falta al siguiente de la
+  lista; nunca rellenes con leads mediocres para cumplir la cuota.
+- Antes de cada nicho ejecuta `node scripts/cli.mjs known --niche <id>`.
+- Al final informa cuántos leads salieron por nicho frente a la cuota.
+- Si recibes `nicheScope: "related"` sin `niches` (modo interactivo), obtén la lista con
+  `node scripts/cli.mjs related <serviceFocus> --count <count>`.
 
 ## 3. Investigar cada candidato
 

@@ -9,6 +9,7 @@ import {
 } from '../lib/store.mjs';
 import { ingestLeads, validateLead, knownBusinesses, STATUSES } from '../lib/leads.mjs';
 import { normalizeState } from '../lib/normalize.mjs';
+import { relatedNiches, allocateQuotas } from '../lib/niches.mjs';
 
 const [, , cmd, ...rest] = process.argv;
 const args = { _: [] };
@@ -38,6 +39,7 @@ const commands = {
 
   brief                         Contexto del trabajador: territorio, servicios activos, nichos y prioridades
   known [--niche id] [--state TX]  Negocios ya en la base (para no repetirlos)
+  related <servicio> [--count N]  Nichos donde encaja un producto y cuántos leads buscar en cada uno
   validate <archivo.json>       Valida un lote de leads sin guardarlo
   ingest <archivo.json> [--run id]  Valida, puntúa, deduplica y guarda un lote de leads
   insights <archivo.json>       Guarda el análisis de nichos generado por /nichos
@@ -61,6 +63,19 @@ Estados: ${STATUSES.join(', ')}`);
       niches: (cfg.niches.items || []).filter((n) => n.active !== false).sort((a, b) => (b.potential?.score ?? 0) - (a.potential?.score ?? 0))
         .map((n) => `${n.id} — ${n.name} · potencial ${n.potential?.score ?? '?'}/100 · prioridad ${n.priority} · crecimiento ${n.growth}${n.potential?.verdict ? ` · ${n.potential.verdict}` : ''}`),
       leadsInDb: loadLeads().leads.length,
+    });
+  },
+
+  related() {
+    const id = args._[0];
+    if (!id) fail('Uso: related <id-del-servicio> [--count N]');
+    const r = relatedNiches(loadAllConfig(), id);
+    if (!r.service) fail(`No existe un servicio activo con id "${id}"`);
+    const count = Math.max(1, Math.floor(Number(args.count)) || 10);
+    const quotas = allocateQuotas(r.niches, count);
+    out({
+      service: r.service.id, count, total: r.total, capped: r.capped,
+      niches: r.niches.map((n) => ({ id: n.id, name: n.name, potential: n.potential?.score ?? null, quota: quotas[n.id] })),
     });
   },
 
