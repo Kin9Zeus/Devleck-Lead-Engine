@@ -1325,6 +1325,235 @@
           }
         ]
       }
+    },
+    {
+      "id": "claude-revit-bridge",
+      "type": "product",
+      "name": "Claude × Revit Bridge — AI Modeling for Revit, AutoCAD & SketchUp",
+      "category": "Applied AI",
+      "active": true,
+      "oneLiner": "A bridge between Claude Code and Autodesk Revit: describe a project, send a sketch, a PDF or a spec sheet, and Revit builds native, editable BIM elements (the same Claude-to-CAD approach is offered for AutoCAD and SketchUp workflows) — installed on your workstations and taught to your whole team in under 5 days.",
+      "description": "ClaudeRevitBridge is a Revit add-in (Revit 2025, 2026 and 2027) built by Devleck and quality-checked by LARQA Arquitectura. It connects Claude Code to Revit through 135 fixed, tested commands, so the team can work in plain language: model complete houses and structures from a short prompt, turn PDFs and floor plans into full 3D models, create parametric families (.rfa) from a manufacturer spec sheet, a photo or an AI-generated 3D model (Meshy AI), follow exact dimensions, build procedural textures and materials from scratch, produce schedules and BIM reports, and run model audits. A 'studio brain' (270+ notes and 147 lessons today) stores BIM methodology, corrected mistakes and the firm's own standards, so the tool learns each new task and applies the rules before every job. Every batch of commands is one Revit transaction (all-or-nothing, one Ctrl+Z undoes it), deletions go to the recycle bin, and the add-in only listens on the local machine (127.0.0.1). Revit is the flagship (the 135 commands above); the same approach is also offered for AutoCAD and SketchUp workflows, with the scope agreed with each client. Devleck sells the installation plus personalized training for the whole team — structured so the team is productive in under 5 days — and optional support. Note: 97 of the 135 commands are in use on real projects; 38 (e.g. IFC/PDF export, audit, clash and warnings tools) are compiled and installed but still in validation (brochure dated 10/11/2026) — present them as 'in validation' unless the administrator confirms otherwise.",
+      "deliverables": [
+        "ClaudeRevitBridge add-in installed and tested on every workstation (Revit 2025 / 2026 / 2027)",
+        "Claude Code set up and connected to Revit, with a connection test and a first live model",
+        "5-day personalized training for the whole team, built on the firm's own projects and standards",
+        "Studio 'brain': the firm's BIM standards, templates and naming rules loaded so results follow house style",
+        "Workflows taught: prompt-to-model, PDF/plans-to-3D, parametric families from specs/photos/Meshy AI models, sheets and documentation, schedules and BIM reports",
+        "Quick-reference playbook (prompts that work, do's and don'ts, quality checklist)",
+        "Optional monthly support and updates (new commands, new Revit versions, brain tuning)"
+      ],
+      "idealCustomer": {
+        "niches": [
+          "architecture-firms",
+          "interior-design-studios",
+          "design-build-remodeling",
+          "homebuilders-developers",
+          "building-product-manufacturers",
+          "engineering-firms",
+          "construction"
+        ],
+        "companySize": "Firms with 3–60 people where at least 2–3 people draft or model in Revit, AutoCAD or SketchUp every day",
+        "description": "Architecture, interior-design, design-build/remodeling, homebuilding and product-manufacturer teams that already pay for Revit, AutoCAD or SketchUp and lose billable hours on repetitive modeling, documentation and family creation — and want to deliver faster and take on more clients with the same staff. Best fit: a principal or BIM lead who is curious about AI but has no safe, structured way to use it on real Revit projects."
+      },
+      "buyingSignals": [
+        "Job posts for a 'Revit technician', 'BIM drafter', 'AutoCAD drafter', 'SketchUp modeler' or 'CAD technician' (they are short on modeling hours)",
+        "Website, portfolio or LinkedIn mentions Revit, AutoCAD, SketchUp or BIM (or an Autodesk partnership)",
+        "Many active projects with a small team; principals still drawing or modeling themselves",
+        "Interior or custom-furniture work that needs custom Revit families (FF&E, millwork, lighting)",
+        "Residential design-build, additions or as-built projects that start from PDFs, photos or sketches",
+        "Manufacturers: product pages that offer 'Download BIM / Revit / CAD files' for a large catalog",
+        "Team already experimenting with ChatGPT / Midjourney / AI renders but without a structured, safe workflow",
+        "Posts about being overloaded, backlog, tight deadlines or turning projects away"
+      ],
+      "disqualifiers": [
+        "Does not use Revit, AutoCAD or SketchUp (only ArchiCAD, Vectorworks or hand drawing) — those three are the programs the tool supports",
+        "One-person practice with no budget, or a team that does not model (renderings/sales only)",
+        "Large global firms with a locked-down IT and their own in-house computational-design / AI team",
+        "Firms with a strict 'no AI on client projects' policy that is not up for discussion",
+        "Real-estate agents and brokerages (they do not model in Revit)"
+      ],
+      "painPointsSolved": [
+        "Senior hours burned on repetitive modeling: walls, openings, dimensions, tags, sheets and views",
+        "Rebuilding furniture, lighting and fixture families by hand from manufacturer PDFs or photos",
+        "Turning a client PDF, floor plan or hand sketch into a usable 3D model takes days",
+        "Not enough capacity: turning down projects or missing deadlines with the same headcount",
+        "Knowledge that lives in one BIM expert's head and is lost when the person leaves",
+        "Mistakes repeated from project to project because nobody wrote the lesson down",
+        "Fear that AI will produce dumb, uneditable geometry that nobody can quantify or deliver"
+      ],
+      "pricing": {
+        "currency": "USD",
+        "model": "Fixed price per package (by number of people trained) + optional monthly support",
+        "from": 1000,
+        "to": 3000,
+        "monthly": {
+          "from": 250,
+          "to": 900
+        },
+        "packages": [
+          {
+            "name": "Studio Pilot — 1 to 3 people",
+            "price": "$1,000",
+            "detail": "Install and connection test for up to 3 people, 5-day training, house-standards starter and a quick-reference playbook."
+          },
+          {
+            "name": "Team — 4 to 10 people",
+            "price": "$2,000",
+            "detail": "Everything in Pilot for 4 to 10 people, training adapted to roles (modelers, documenters, designers) and a live session on a real project of the firm."
+          },
+          {
+            "name": "Firm — 11 to 30 people",
+            "price": "$3,000",
+            "detail": "Full rollout for 11 to 30 people with the firm's BIM/CAD standards and templates loaded into the studio brain, role-based cohorts and a 30-day follow-up."
+          },
+          {
+            "name": "Support & updates (optional)",
+            "price": "$250–$900 / month",
+            "detail": "New commands and Revit versions, brain tuning, office hours and priority help."
+          }
+        ],
+        "notes": "Precio fijo por paquete según el número de personas (puestos) que reciben la herramienta y las clases. Por ahora no hay licencia del add-in: se cobra la instalación + la capacitación de 5 días (el soporte mensual es opcional). Revit, AutoCAD o SketchUp y la cuenta de Claude los paga el cliente directamente. Más de 30 personas o varias sedes: cotizar a medida."
+      },
+      "timeline": "Install in 1 day · team operational in 5 days · optional 30-day follow-up",
+      "roi": "Illustrative: if a 6-person team saves 5 hours per person per week on repetitive modeling, documentation and family creation at a $60/hour loaded cost, that is ~$93,600 a year in recovered capacity — enough to take on extra projects without hiring. Adjust the hours and rate with the prospect's own numbers.",
+      "pitch": {
+        "hook": "Most {niche} teams spend their best people's hours on repetitive CAD and Revit work — walls, doors, sheets, dimensions, and rebuilding families from manufacturer PDFs. We connect Claude to Revit (and to AutoCAD and SketchUp workflows) and train your whole team to use it in under five days, so the same staff delivers faster and takes on more projects.",
+        "valueProps": [
+          "Describe the project in plain language and Revit builds native, editable BIM elements — not a render, not a dumb mesh",
+          "Parametric families from a spec sheet, a photo or an AI-generated 3D model, with the real manufacturer dimensions",
+          "Plans and PDFs turned into full 3D models, then sections and sheets ready to review",
+          "Your whole team trained on your own projects and standards — productive in under 5 days",
+          "Works with the programs your team already uses: Revit (flagship), AutoCAD and SketchUp",
+          "Safe by design: fixed, tested commands (no arbitrary code) and every batch is one transaction — one Ctrl+Z undoes it"
+        ],
+        "proof": "We offer a free live demo: bring a sketch, a PDF or a manufacturer spec sheet and we model it in Revit together. The tool is already used on 25 projects and families (houses, structure, sections and sheets, furniture and lighting), with quality control by LARQA Arquitectura."
+      },
+      "objections": [
+        {
+          "objection": "AI can't produce professional-quality BIM.",
+          "response": "It doesn't draw pictures — it drives Revit through fixed commands, so every wall, column and family is a native element with levels, parameters and types you can edit and quantify. Claude also exports views and checks them against the brief before handing over, and a professional on your team always reviews the result. Let us show you on your own sketch."
+        },
+        {
+          "objection": "We worry about the confidentiality of our client projects.",
+          "response": "The add-in only listens on the local machine and runs fixed commands. Claude itself works under your own Claude account, so we set it up with a commercial plan (Team/Enterprise or API), which Anthropic states is not used to train models by default, and we write a short AI-use policy with you. Part of the training covers what never goes into a prompt."
+        },
+        {
+          "objection": "My team doesn't have time to learn a new tool.",
+          "response": "That's why it's 5 days, built on your real projects: by day 2 people are already modeling something they would have done by hand. The training pays for itself with the hours it removes from repetitive work."
+        },
+        {
+          "objection": "We already have templates and a BIM manager.",
+          "response": "Perfect — we load your standards into the studio brain so the tool follows them, and your BIM manager becomes the person who reviews and extends it. It multiplies the expertise you already have instead of replacing it."
+        },
+        {
+          "objection": "Could it break or corrupt our model?",
+          "response": "Every batch is a single transaction: it either applies completely or not at all, and one Ctrl+Z undoes it. Deletions go to the recycle bin. We always recommend working on a copy during the first week."
+        },
+        {
+          "objection": "Autodesk will add AI to Revit anyway — why not wait?",
+          "response": "Maybe, but the value is in how your team works with it: your standards, your families, your workflow. The firms that learn it now are the ones that take the extra projects this year. Nothing we set up is lost if Autodesk adds more later."
+        },
+        {
+          "objection": "Are the Revit / AutoCAD / SketchUp licenses and Claude included?",
+          "response": "No — you keep your own software subscriptions and your Claude account, so you own those relationships. Our price covers the installation and the personalized training, and monthly support is optional; there is no separate license fee for the tool."
+        }
+      ],
+      "keywords": [
+        "revit ai",
+        "claude revit",
+        "revit automation",
+        "bim automation",
+        "revit family from photo",
+        "revit family creation",
+        "pdf to revit model",
+        "ai for architects",
+        "revit training",
+        "autocad ai",
+        "sketchup ai",
+        "cad automation",
+        "bim training",
+        "revit add-in"
+      ],
+      "salesGuide": {
+        "simple": "Es un puente entre Claude (IA) y el software de diseño del equipo: Revit como producto principal, y también AutoCAD y SketchUp. El arquitecto o diseñador le escribe a Claude en español o inglés lo que necesita — «vivienda de 50 m², dos dormitorios, lámina A101» — y Revit lo modela con elementos BIM reales y editables: muros, columnas, vigas, láminas, cotas y familias paramétricas. También convierte un PDF o un plano en un modelo 3D, crea muebles y luminarias exactos desde la ficha técnica, una foto o un modelo 3D hecho con Meshy AI, y genera texturas, tablas e informes. Nosotros lo instalamos y capacitamos a todo el equipo para que lo dominen en menos de 5 días.",
+        "howItWorks": [
+          "Demo gratis: el prospecto trae un croquis, un PDF o una ficha técnica y lo modelamos juntos en vivo en Revit.",
+          "Diagnóstico corto: qué programa usan (Revit, AutoCAD o SketchUp) y su versión, cuántas personas recibirán las clases, quién modela y quién documenta, estándares BIM de la oficina.",
+          "Día 1 — Instalación en cada equipo, prueba de conexión y primer modelo desde un prompt.",
+          "Día 2 — Familias paramétricas: desde ficha técnica, foto o modelo 3D de Meshy AI; materiales y texturas.",
+          "Día 3 — Del PDF/plano al modelo 3D completo; estructura y cortes; medidas exactas.",
+          "Día 4 — Láminas y documentación, tablas e informes BIM, auditorías del modelo (función en validación: se muestra como avance) y el «cerebro» del estudio (normas propias, lecciones aprendidas).",
+          "Día 5 — Proyecto real de la oficina de punta a punta, revisión de calidad y entrega del playbook.",
+          "Seguimiento opcional a 30 días y soporte mensual (nuevos comandos, nuevas versiones de Revit)."
+        ],
+        "example": "Ejemplo de demo (del brochure): una persona fotografía un croquis a mano y la herramienta modela una vivienda aporticada de 6×10 m con zapatas de 0,80 m, columnas y vigas de 20×20 cm, muro de ladrillo con capas reales, andén perimetral y cubierta a cuatro aguas, y entrega planta arquitectónica, planta de cimentación y cubierta en láminas. Otro caso real: una butaca giratoria modelada desde la foto del fabricante, con las medidas exactas, lista para cargar en cualquier proyecto.",
+        "qualifyingQuestions": [
+          "Which design software do you use — Revit, AutoCAD, SketchUp — and how many people work in it every day?",
+          "How many hours a week does your team spend on repetitive modeling, documentation or building families?",
+          "Do you create custom families (furniture, lighting, millwork)? How long does one take?",
+          "Are you or your team using ChatGPT, Claude or any AI today? Do you have rules about what goes into it?",
+          "Are you turning down work or missing deadlines because of capacity?",
+          "Who is your BIM lead, and do you have written BIM standards or templates?"
+        ],
+        "priceTalk": "Empieza por la capacidad, no por la herramienta: si un equipo de 6 personas ahorra 5 horas por persona a la semana a USD 60/hora, son ~USD 93.600 al año. El paquete del equipo cuesta una fracción y se paga con uno o dos proyectos extra. Antes de dar precio cierra la demo y confirma qué programa usan (Revit, AutoCAD o SketchUp) y cuántas personas recibirán las clases. El precio es fijo por paquete: 1 a 3 personas USD 1.000, 4 a 10 USD 2.000 y 11 a 30 USD 3.000, sin licencia del add-in; el soporte mensual es opcional (USD 250–900).",
+        "redFlags": [
+          "No usan Revit, AutoCAD ni SketchUp (solo ArchiCAD, Vectorworks o dibujo a mano): no es cliente de este producto.",
+          "Revit es el producto validado (135 comandos). Para AutoCAD y SketchUp la integración se acota con cada cliente: confirma el alcance con el administrador antes de prometer comandos o resultados concretos.",
+          "Agentes inmobiliarios o corredoras: no modelan en Revit; para el nicho inmobiliario busca desarrolladores y constructores de vivienda.",
+          "No prometas como «listas» las funciones en validación (exportar IFC/PDF, auditoría, detección de choques, avisos): di que están en validación o confirma con el administrador.",
+          "No prometas que reemplaza al arquitecto o al BIM manager: acelera su trabajo y siempre hay revisión profesional.",
+          "No garantices un porcentaje de ahorro de tiempo: usa la fórmula del ROI con los números del prospecto.",
+          "Revit, AutoCAD o SketchUp y Claude se pagan aparte (el cliente los contrata directo); acláralo antes de cotizar."
+        ],
+        "upsell": "Capacitación general en IA para el resto de la oficina (administración, propuestas, marketing) con «AI Adoption Training», asistente privado sobre sus proyectos y especificaciones con «Private AI Assistant», y automatización de propuestas y control documental con «Back-Office Process Automation». El soporte mensual mantiene la relación abierta.",
+        "glossary": [
+          {
+            "term": "BIM",
+            "meaning": "Modelado de información de construcción: un modelo 3D donde cada elemento (muro, puerta, columna) tiene datos reales."
+          },
+          {
+            "term": "Revit",
+            "meaning": "El software BIM de Autodesk que usan arquitectura, estructura e instalaciones."
+          },
+          {
+            "term": "AutoCAD",
+            "meaning": "El software de dibujo técnico 2D/3D de Autodesk, muy usado en planos y detalles."
+          },
+          {
+            "term": "SketchUp",
+            "meaning": "Software de modelado 3D muy usado en diseño de interiores, arquitectura y presentaciones."
+          },
+          {
+            "term": "Add-in",
+            "meaning": "Programa que se instala dentro de Revit para agregarle funciones; aquí conecta Revit con Claude."
+          },
+          {
+            "term": "Familia (.rfa)",
+            "meaning": "Un objeto parametrizable de Revit (silla, ventana, luminaria) que se carga en cualquier proyecto."
+          },
+          {
+            "term": "Paramétrico",
+            "meaning": "Que cambia con medidas y reglas: si cambias el ancho, todo se ajusta sin romperse."
+          },
+          {
+            "term": "Meshy AI",
+            "meaning": "Servicio que genera modelos 3D con IA; la herramienta los convierte en familias de Revit limpias y editables."
+          },
+          {
+            "term": "Lámina (sheet)",
+            "meaning": "Plano de entrega con vistas, cotas y cuadro de rotulación."
+          },
+          {
+            "term": "IFC",
+            "meaning": "Formato abierto para intercambiar modelos BIM entre programas (exportación en validación)."
+          },
+          {
+            "term": "Transacción",
+            "meaning": "Un lote de cambios que se aplica completo o no se aplica; Ctrl+Z lo deshace de una vez."
+          }
+        ]
+      }
     }
   ]
 }

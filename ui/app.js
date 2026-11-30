@@ -601,7 +601,7 @@ function nichesPage() {
   view.innerHTML = `
     ${head('Potencial de <em>nichos</em>', 'Cada nicho se califica con la misma rúbrica y datos de mercado de EE. UU. (BLS, Census, asociaciones e informes de industria), con su fuente. Nada al azar.',
       `<button class="btn" id="n-method">${icon('book')} Cómo se calcula</button><button class="btn primary" id="n-run">${icon('sparkles')} Re-analizar con IA</button>`)}
-    ${cfg._methodology ? `<div class="callout" style="margin-bottom:18px"><b>Calibración del ${esc(cfg._methodology.updatedAt)}.</b> Potencial = ${Object.entries(W).map(([k, w]) => `${DIM_LABELS[k]} ${Math.round(w * 100)}%`).join(' · ')}. La prioridad (★) se deriva del potencial: ${esc(cfg._methodology.priorityBands)}.</div>` : ''}
+    ${cfg._methodology ? `<div class="callout" style="margin-bottom:18px"><b>Cómo se calcula.</b> Potencial = ${Object.entries(W).map(([k, w]) => `${DIM_LABELS[k]} ${Math.round(w * 100)}%`).join(' · ')}. La prioridad (★) se deriva del potencial: ${esc(cfg._methodology.priorityBands)}.</div>` : ''}
     <div class="grid g3">${items.map((n) => {
       const p = n.potential;
       const i = insMap.get(n.id);

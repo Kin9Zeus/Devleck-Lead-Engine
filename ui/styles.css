@@ -497,3 +497,6 @@ table.leads tbody tr.selected { background: var(--lime-soft); }
 }
 .lead-tasks { grid-template-columns: minmax(0, 1fr); }
 .task-line > .truncate { min-width: 0; flex: 1 1 120px; }
+
+/* Chips con nombres largos (ej. servicios con título extenso) no deben ensanchar la página */
+.chips .badge { max-width: 100%; height: auto; min-height: 22px; padding-top: 2px; padding-bottom: 2px; white-space: normal; line-height: 1.3; }

@@ -74,8 +74,7 @@
             "detail": "Los joyeros independientes fueron el segmento más fuerte y representan ~35% de las ventas de joyería (Rapaport / Statista).",
             "source": "https://rapaport.com/magazine-article/shifting-tides-in-the-us-jewelry-market/"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -152,8 +151,7 @@
             "detail": "Encuesta Dental Economics–Levin 2025: 89% percibe escasez de personal y 76% tiene al menos una vacante abierta.",
             "source": "https://www.dentaleconomics.com/practice/article/55368689/findings-from-the-2025-dental-economics-levin-group-annual-practice-survey"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -225,8 +223,7 @@
             "detail": "Mercado de med spas en EE. UU.: ~USD 25.1B en 2025, CAGR ~9.6% a 2031 (Mobility Foresights); Grand View estima CAGR global 15.9% 2026–2033 con EE. UU. como mayor mercado.",
             "source": "https://www.grandviewresearch.com/industry-analysis/medical-spa-market?id=155"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -302,8 +299,7 @@
             "detail": "La ABA cita el mismo dato: solo 40% de las firmas responde consultas telefónicas.",
             "source": "https://americanbar.org/groups/law_practice/resources/law-practice-magazine/2025/march-april-2025/laws-new-first-impression-transforming-client-intake"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -380,8 +376,7 @@
             "detail": "~125.000 empresas y 570.000 técnicos; la escasez de personal se traduce en llamadas de servicio perdidas (Simpro, citando IBISWorld/BLS).",
             "source": "https://simprogroup.com/blog/hvac-industry-statistics-2026"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -416,7 +411,7 @@
         "Operations Manager"
       ],
       "bestTimeToCall": "Tue–Thu 09:00–11:00 local",
-      "notes": "Target teams/brokerages, not individual agents.",
+      "notes": "Target teams/brokerages, not individual agents. For Claude × Revit Bridge target homebuilders-developers instead: agents and brokerages do not model in Revit.",
       "potential": {
         "score": 50,
         "confidence": "medium",
@@ -452,8 +447,7 @@
             "detail": "Ventas de vivienda usada: algo más de 4M en 2024 y algo menos en 2025; muchos agentes dejan la profesión.",
             "source": "https://www.housingwire.com/articles/business-practices-changed-but-real-estate-agents-remained-active-in-2025/"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -526,8 +520,7 @@
             "detail": "Las firmas pequeñas y medianas despliegan IA más lento que las grandes, lo que aumenta su necesidad de personal.",
             "source": "https://www.cfodive.com/news/is-accounting-shortage-over-its-complicated-CPA/826771/"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -599,8 +592,7 @@
             "detail": "A finales de 2025 los transportistas seguían reportando caídas interanuales en tarifas, volúmenes e ingresos; la recesión supera los tres años.",
             "source": "https://www.truckinginfo.com/news/after-three-years-of-pressure-motor-carriers-and-brokers-see-early-signs-of-a-turn"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -617,7 +609,8 @@
       "matchingServices": [
         "process-automation",
         "custom-web-platform",
-        "mobile-app"
+        "mobile-app",
+        "claude-revit-bridge"
       ],
       "typicalPains": [
         "Estimating takes days",
@@ -635,7 +628,7 @@
         "Project Executive"
       ],
       "bestTimeToCall": "Mon–Fri 07:00–08:30 or 15:30–17:00 local",
-      "notes": "",
+      "notes": "For Claude × Revit Bridge, only contractors with a BIM / VDC or preconstruction team that works in Revit or AutoCAD; design-build firms with in-house design belong to design-build-remodeling.",
       "potential": {
         "score": 66,
         "confidence": "high",
@@ -671,8 +664,7 @@
             "detail": "AGC/NCCER 2025: 92% de los contratistas tiene dificultad para llenar vacantes y 45% reporta retrasos por falta de personal.",
             "source": "https://www.agc.org/news/2025/08/28/construction-workforce-shortages-are-leading-cause-project-delays-immigration-enforcement-affects"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -748,8 +740,7 @@
             "detail": "Datos del Census muestran que el comercio mayorista va por detrás de la tasa nacional de adopción de IA.",
             "source": "https://distributionstrategy.com/2026/05/census-bureau-data-show-wholesale-trade-lagging-national-ai-adoption-rate/"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -819,8 +810,7 @@
             "detail": "Big I Agency Universe 2026: ~37.000 agencias independientes; tres cuartos con ingresos al alza y adopción de IA triplicada desde 2024.",
             "source": "https://www.insurancebusinessmag.com/us/news/technology/independent-agency-revenue-rose-at-three-in-four-firms-as-ai-adoption-tripled-big-i-study-finds-590958.aspx"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -893,8 +883,7 @@
             "detail": "Encuesta NAM 2T 2026: 74.2% con perspectiva positiva; el 4T 2025 mostró que 72.8% de los pequeños y medianos pagó aranceles sobre insumos.",
             "source": "https://nam.org/manufacturers-q1-survey-trade-business-challenges-persist-but-optimism-up/"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -963,8 +952,7 @@
             "detail": "SIA: ingresos de staffing −3% en 2025 a ~USD 179.8B, tras −12% en 2024 y −14% en 2023.",
             "source": "https://www.staffingindustry.com/news/global-daily-news/staffing-headwinds-persist-industry-revenue-to-slip-3"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -1037,8 +1025,7 @@
             "detail": "Hogares en alquiler unifamiliar: ~14.6M en 2025, máximo de siete años.",
             "source": "https://www.credaily.com/briefs/single-family-homes-rentals-hit-seven-year-high/"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -1107,8 +1094,7 @@
             "detail": "BLS proyecta +18.6% de empleo en servicios de salud en casa (325.800 empleos) y +21% en servicios para adultos mayores y personas con discapacidad, 2024–2034.",
             "source": "https://www.bls.gov/news.release/ecopro.nr0.htm"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -1181,8 +1167,7 @@
             "detail": "La escasez de veterinarios y técnicos licenciados está subiendo salarios (Grand View Research).",
             "source": "https://www.grandviewresearch.com/industry-analysis/us-veterinarians-market"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -1252,8 +1237,7 @@
             "detail": "HFA: récord de 81 millones de miembros en 2025; estudios boutique +2.5% de visitas por sede en el 2T 2026.",
             "source": "https://www.healthandfitness.org/?p=5889"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -1322,8 +1306,7 @@
             "detail": "NRA: ventas proyectadas de USD 1.55T en 2026, pero ~60% de operadores reportó caída de tráfico en 2025; los restaurantes independientes cayeron 2.5% (Technomic).",
             "source": "https://restaurant.org/education-and-resources/resource-library/report-sales-to-hit-$1-55t-in-2026-despite-challenging-business-environment/"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -1395,8 +1378,7 @@
             "detail": "Census: ventas de e-commerce de USD 340.2B en el 2T 2026 (+12.2% interanual), 17.1% del total minorista.",
             "source": "https://fred.stlouisfed.org/graph/?g=Bebu"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -1467,8 +1449,7 @@
             "detail": "Carta 1T 2026: el capital semilla subió 25%, pero el número de rondas cayó 21% (381 frente a 481).",
             "source": "https://carta.com/data/state-of-private-markets-q1-2026-full-report/"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -1538,24 +1519,24 @@
             "detail": "Wood Mackenzie: 995 MWdc residenciales en el 2T 2026, el total trimestral más bajo en cinco años; SEIA prevé una contracción significativa en 2026.",
             "source": "https://seia.org/research-resources/solar-market-insight-report-q2-2026/"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
       "id": "engineering-firms",
-      "name": "Engineering & architecture firms",
+      "name": "Engineering firms (civil, structural, MEP)",
       "priority": 4,
       "active": true,
       "growth": "high",
       "searchKeywords": [
         "civil engineering firm",
         "structural engineering firm",
-        "architecture firm"
+        "MEP engineering firm"
       ],
       "matchingServices": [
         "private-ai-knowledge",
-        "process-automation"
+        "process-automation",
+        "claude-revit-bridge"
       ],
       "typicalPains": [
         "Searching past projects/specs",
@@ -1572,7 +1553,7 @@
         "Operations Director"
       ],
       "bestTimeToCall": "Tue–Thu 09:00–11:00 local",
-      "notes": "",
+      "notes": "Architecture firms live in the architecture-firms niche. For Claude × Revit Bridge, target structural or MEP firms that model in Revit or AutoCAD.",
       "potential": {
         "score": 70,
         "confidence": "high",
@@ -1612,8 +1593,7 @@
             "detail": "82% de las firmas grandes tiene política de IA frente a solo 11% de las pequeñas.",
             "source": "https://engineeringinc.acec.org/blog/engineering-firms-report-rebounding-economic-confidence-accelerating-ai-investment/"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -1681,8 +1661,7 @@
             "detail": "S&P Global Mobility: edad promedio de los vehículos de EE. UU. de 12.8 años en 2025, récord.",
             "source": "https://www.spglobal.com/automotive-insights/en/blogs/2025/05/average-age-of-vehicle-in-us"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -1750,8 +1729,7 @@
             "detail": "Aproximadamente un millón de compradores de autos nuevos salió del mercado, con efectos en cadena en la industria.",
             "source": "https://www.autobodynews.com/news/one-million-new-car-buyers-have-left-the-market-and-the-ripple-effects-are-reaching-collision-shops"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -1820,8 +1798,7 @@
             "detail": "CoStar/Tourism Economics: RevPAR −0.3% en 2025 (primera caída no recesiva registrada); pronóstico de +4.4% para 2026.",
             "source": "https://www.hoteldive.com/news/costar-tourism-economics-raise-us-hotel-performance-outlook-2026/827318/"
           }
-        ],
-        "updatedAt": "2026-11-07"
+        ]
       }
     },
     {
@@ -1882,13 +1859,400 @@
             "note": "Fundadores accesibles."
           }
         },
-        "evidence": [],
-        "updatedAt": "2026-11-07"
+        "evidence": []
+      }
+    },
+    {
+      "id": "architecture-firms",
+      "name": "Architecture firms & design studios (residential, commercial, interiors-exteriors)",
+      "priority": 3,
+      "active": true,
+      "growth": "low",
+      "searchKeywords": [
+        "architecture firm",
+        "residential architect",
+        "commercial architecture firm",
+        "architectural design studio",
+        "architect BIM Revit",
+        "architecture and interior design firm",
+        "architectural drafting AutoCAD"
+      ],
+      "matchingServices": [
+        "claude-revit-bridge",
+        "ai-adoption-training",
+        "private-ai-knowledge",
+        "process-automation"
+      ],
+      "typicalPains": [
+        "Senior hours lost on repetitive Revit modeling and documentation",
+        "Custom families rebuilt by hand from spec sheets",
+        "Not enough capacity for the work they win",
+        "BIM know-how concentrated in one person"
+      ],
+      "signals": [
+        "Job posts for Revit / BIM technicians",
+        "Website or LinkedIn mentions Revit or BIM",
+        "Many projects for a small team",
+        "Posts about backlog or tight deadlines"
+      ],
+      "decisionMakers": [
+        "Principal / Founding Partner",
+        "Studio Director",
+        "BIM Manager / Design Technology Lead",
+        "Operations Director"
+      ],
+      "bestTimeToCall": "Tue–Thu 10:00–12:00 local (avoid Monday mornings and Friday afternoons)",
+      "notes": "Qualify the software first: they must use Revit, AutoCAD or SketchUp (firms on ArchiCAD or Vectorworks only are not a fit). Sweet spot: 5–50 people with a principal who is open to AI. Skip global firms with their own computational-design team.",
+      "potential": {
+        "score": 61,
+        "confidence": "medium",
+        "verdict": "Mercado en contracción pero con el mejor encaje del catálogo: vender capacidad («más proyectos con el mismo equipo»), no ahorro de costos. Calificar primero qué programa usan (Revit, AutoCAD o SketchUp) y apuntar a oficinas de 5–50 personas.",
+        "evidence": [
+          {
+            "detail": "AIA/Deltek ABI, agosto de 2026: 47,2 (por debajo de 50 = contracción); entre enero y agosto de 2026 el índice se movió entre 43,8 y 49,8.",
+            "source": "https://www.aia.org/resource-center/abi-august-2026-architecture-firm-billings-continue-decline"
+          },
+          {
+            "detail": "AIA Business of Architecture 2026 (datos de 2025): 74% de las firmas usa IA en operaciones diarias y facturaron USD 121.700 millones (reportado por MarketScale; confirmar en el informe de AIA).",
+            "source": "https://www.marketscale.com/industries/architecture-and-design/aia-survey-finds-74-of-architecture-firms-used-ai-in-day-to-day-operations-in-2025"
+          },
+          {
+            "detail": "Census County Business Patterns: ~22.800 establecimientos de servicios de arquitectura en 2023 (cifra de un grupo NAICS más amplio, según la fuente).",
+            "source": "https://vantainsights.com/industry/541310-architectural-services"
+          }
+        ],
+        "dimensions": {
+          "growth": {
+            "score": 3,
+            "note": "Facturación en contracción: el ABI de AIA/Deltek sigue por debajo de 50 (47,2 en agosto de 2026) tras más de tres años sin que la mayoría reporte crecimiento."
+          },
+          "pain": {
+            "score": 7,
+            "note": "Con facturación débil y equipos ajustados, la presión es hacer más con el mismo personal; la IA ya se usa en el día a día de la mayoría de las firmas, pero sin flujos estructurados."
+          },
+          "budget": {
+            "score": 5,
+            "note": "Márgenes presionados por tasas e incertidumbre; aun así el paquete cuesta menos que un técnico BIM a tiempo parcial."
+          },
+          "fit": {
+            "score": 9,
+            "note": "Producto dedicado: ClaudeRevitBridge (Revit) y enfoque equivalente para AutoCAD y SketchUp, con instalación y capacitación de 5 días."
+          },
+          "market": {
+            "score": 8,
+            "note": "~22.000 establecimientos de servicios de arquitectura (Census CBP, fuente secundaria); se asume que la mayoría trabaja en Revit, AutoCAD o SketchUp (criterio, sin cifra)."
+          },
+          "reach": {
+            "score": 6,
+            "note": "Los socios están ocupados, pero en oficinas pequeñas contestan; mejor entre semana en la mañana."
+          }
+        }
+      }
+    },
+    {
+      "id": "interior-design-studios",
+      "name": "Interior & exterior design studios (residential, hospitality, FF&E)",
+      "priority": 2,
+      "active": true,
+      "growth": "medium",
+      "searchKeywords": [
+        "interior design firm",
+        "interior architecture studio",
+        "residential interior designer",
+        "hospitality interior design",
+        "FF&E design firm",
+        "interior design studio Revit"
+      ],
+      "matchingServices": [
+        "claude-revit-bridge",
+        "generative-content",
+        "ai-adoption-training"
+      ],
+      "typicalPains": [
+        "Custom furniture, lighting and millwork must be modeled from manufacturer sheets or photos",
+        "Client presentations take days of 3D work",
+        "Few people on staff know Revit well"
+      ],
+      "signals": [
+        "Portfolio with custom furniture or millwork",
+        "Mentions Revit, 3D visualization or BIM in services or job posts",
+        "Hospitality or multi-unit projects",
+        "Hiring 3D / visualization designers"
+      ],
+      "decisionMakers": [
+        "Principal Designer / Owner",
+        "Design Director",
+        "Studio Manager"
+      ],
+      "bestTimeToCall": "Tue–Thu 10:00–12:00 local",
+      "notes": "Many interior studios work in SketchUp or AutoCAD, which the product also supports: confirm the software before pitching. Strongest angle is models and families from spec sheets, photos or Meshy models plus quick 3D presentations. Pure landscape studios that draw by hand or in other tools are not a fit.",
+      "potential": {
+        "score": 59,
+        "confidence": "low",
+        "verdict": "Buen encaje porque el producto cubre Revit, AutoCAD y SketchUp (sin cifra de adopción de software en el sector). Apuntar a estudios comerciales y de hospitalidad con mobiliario a medida y empezar con la demo de una pieza desde la ficha del fabricante.",
+        "evidence": [
+          {
+            "detail": "ASID 2025 State of Interior Design (con datos de Barnes Report): ~17.500 firmas de diseño interior en 2025 (+3,4%) y 56.449 diseñadores autónomos adicionales.",
+            "source": "https://officeinsight.com/officenewswire/asid-releases-2025-state-of-interior-design-report/"
+          }
+        ],
+        "dimensions": {
+          "growth": {
+            "score": 5,
+            "note": "Cerca de 17.500 firmas de diseño interior en 2025, +3,4% frente a 2024 (ASID/Barnes), con crecimiento moderado por tasas y la incertidumbre."
+          },
+          "pain": {
+            "score": 5,
+            "note": "Dolor real en familias a medida y visualización; no hay cifra de adopción de software en el sector."
+          },
+          "budget": {
+            "score": 5,
+            "note": "Estudios pequeños con ticket variable; el paquete de 1–3 puestos es accesible."
+          },
+          "fit": {
+            "score": 8,
+            "note": "Modelos y familias desde foto, ficha técnica o Meshy encajan muy bien, y SketchUp y AutoCAD (muy comunes en interiorismo, criterio sin cifra) están dentro del alcance del producto."
+          },
+          "market": {
+            "score": 7,
+            "note": "~17.500 firmas más decenas de miles de diseñadores independientes (ASID/Barnes)."
+          },
+          "reach": {
+            "score": 7,
+            "note": "Estudios dirigidos por su dueño: contestan y deciden rápido."
+          }
+        }
+      }
+    },
+    {
+      "id": "design-build-remodeling",
+      "name": "Design-build & remodeling firms (in-house design)",
+      "priority": 2,
+      "active": true,
+      "growth": "low",
+      "searchKeywords": [
+        "design build remodeling firm",
+        "design-build contractor",
+        "custom home remodeler",
+        "whole house remodel design build",
+        "home addition design build"
+      ],
+      "matchingServices": [
+        "claude-revit-bridge",
+        "process-automation",
+        "ai-adoption-training",
+        "web-performance-seo"
+      ],
+      "typicalPains": [
+        "Drawings and 3D for every proposal take days before they can sell the job",
+        "As-built models and plans from PDFs or photos are slow",
+        "Estimating and design are bottlenecked on one or two people"
+      ],
+      "signals": [
+        "In-house design team or staff architect",
+        "Mentions Revit, 3D renderings or BIM",
+        "Whole-house remodels, additions or high-end projects",
+        "Hiring designers or drafters"
+      ],
+      "decisionMakers": [
+        "Owner / President",
+        "Design Director",
+        "Operations Manager"
+      ],
+      "bestTimeToCall": "Mon–Fri 07:00–08:30 or 15:30–17:00 local",
+      "notes": "Only firms that produce their own drawings. Pure contractors with no in-house design belong to the construction niche. Confirm they use Revit, AutoCAD or SketchUp.",
+      "potential": {
+        "score": 57,
+        "confidence": "low",
+        "verdict": "Mercado grande pero en desaceleración. Atacar solo firmas con equipo de diseño propio y usar la demo «del PDF al modelo 3D» como gancho.",
+        "evidence": [
+          {
+            "detail": "Harvard JCHS: el crecimiento del gasto en remodelación se frenará con fuerza a inicios de 2027.",
+            "source": "https://www.jchs.harvard.edu/press-releases/remodeling-growth-slow-sharply-early-2027"
+          }
+        ],
+        "dimensions": {
+          "growth": {
+            "score": 3,
+            "note": "Harvard JCHS proyecta que el crecimiento de la remodelación se frene con fuerza a inicios de 2027."
+          },
+          "pain": {
+            "score": 6,
+            "note": "Diseño y planos son un cuello de botella antes de cerrar el trabajo; evidencia mayormente anecdótica."
+          },
+          "budget": {
+            "score": 6,
+            "note": "Proyectos de remodelación de alto valor financian herramientas que aceleran la propuesta."
+          },
+          "fit": {
+            "score": 7,
+            "note": "Planos a modelo 3D y vivienda desde croquis encajan; con Revit, AutoCAD o SketchUp en el alcance cubre a la mayoría de los que dibujan en casa."
+          },
+          "market": {
+            "score": 8,
+            "note": "Gran cantidad de firmas de remodelación y diseño-construcción."
+          },
+          "reach": {
+            "score": 5,
+            "note": "Dueños en obra: llamar temprano o al final del día."
+          }
+        }
+      }
+    },
+    {
+      "id": "homebuilders-developers",
+      "name": "Homebuilders, custom builders & small residential developers",
+      "priority": 2,
+      "active": true,
+      "growth": "low",
+      "searchKeywords": [
+        "custom home builder",
+        "residential developer",
+        "home builder design team",
+        "modular home builder",
+        "small multifamily developer",
+        "build to rent developer"
+      ],
+      "matchingServices": [
+        "claude-revit-bridge",
+        "custom-web-platform",
+        "process-automation",
+        "generative-content"
+      ],
+      "typicalPains": [
+        "Plan variants and option sets take weeks of drafting",
+        "Back-and-forth with architects slows entitlements and permits",
+        "Marketing needs 3D visuals before construction"
+      ],
+      "signals": [
+        "In-house design or drafting department",
+        "Repeating plan catalogs or modular lines",
+        "Mentions Revit, BIM or 3D models",
+        "Many lots or phases in development"
+      ],
+      "decisionMakers": [
+        "Owner / President",
+        "VP of Design or Land Development",
+        "Director of Construction"
+      ],
+      "bestTimeToCall": "Mon–Fri 07:00–08:30 or 15:30–17:00 local",
+      "notes": "This is the right target for the real-estate side of the business: developers and builders model; individual agents and brokerages do not. Confirm the design software (Revit, AutoCAD or SketchUp) before pitching.",
+      "potential": {
+        "score": 58,
+        "confidence": "low",
+        "verdict": "Mercado débil hoy, pero ticket alto y encaje directo con las demos de vivienda. Apuntar a constructores a medida y desarrolladores con equipo de diseño propio.",
+        "evidence": [
+          {
+            "detail": "NAHB (octubre de 2026): 2026 será el segundo año consecutivo con caída en la construcción unifamiliar y se esperan más descensos en 2027.",
+            "source": "https://www.nahb.org/blog/2026/10/housing-headwinds-intensify"
+          }
+        ],
+        "dimensions": {
+          "growth": {
+            "score": 3,
+            "note": "NAHB: 2026 es el segundo año seguido de caída en vivienda unifamiliar, con más descensos esperados en 2027."
+          },
+          "pain": {
+            "score": 6,
+            "note": "Variantes de planos, permisos y visualización previa; evidencia mayormente anecdótica."
+          },
+          "budget": {
+            "score": 7,
+            "note": "Proyectos de alto valor: el paquete es pequeño frente al costo de un proyecto."
+          },
+          "fit": {
+            "score": 8,
+            "note": "Vivienda desde croquis o PDF, estructura y juegos de planos son justo las demos del producto; funciona con Revit, AutoCAD o SketchUp."
+          },
+          "market": {
+            "score": 6,
+            "note": "Muchos constructores a medida y pequeños desarrolladores, pero fragmentado."
+          },
+          "reach": {
+            "score": 5,
+            "note": "Dueños ocupados; mejor temprano o al final del día."
+          }
+        }
+      }
+    },
+    {
+      "id": "building-product-manufacturers",
+      "name": "Building product & furniture manufacturers (need CAD / BIM models)",
+      "priority": 2,
+      "active": true,
+      "growth": "medium",
+      "searchKeywords": [
+        "building products manufacturer",
+        "architectural furniture manufacturer",
+        "architectural lighting manufacturer",
+        "plumbing fixtures manufacturer",
+        "millwork manufacturer",
+        "download Revit families BIM objects manufacturer"
+      ],
+      "matchingServices": [
+        "claude-revit-bridge",
+        "generative-content",
+        "process-automation"
+      ],
+      "typicalPains": [
+        "Specifiers favor products that come with a ready CAD/BIM model, and every product line needs many files",
+        "Creating and maintaining Revit families is slow and usually outsourced",
+        "Marketing needs 3D models and renders for every SKU"
+      ],
+      "signals": [
+        "Website offers 'Download BIM / Revit / CAD files'",
+        "Large catalog with many SKUs",
+        "Hiring a BIM specialist or CAD technician",
+        "Sells through architects and designers (specification channel)"
+      ],
+      "decisionMakers": [
+        "Marketing Director",
+        "Product Manager",
+        "Director of Architectural Sales / Specification",
+        "Engineering Manager"
+      ],
+      "bestTimeToCall": "Tue–Thu 10:00–12:00 local",
+      "notes": "Their need is CAD/BIM content for many products. The catalog sells installation + training so their own team can produce models and families much faster; producing the families FOR them would be a separate offer that is not in the catalog yet, so confirm scope with the administrator before promising it. Skip giant manufacturers that already run a BIM content team.",
+      "potential": {
+        "score": 57,
+        "confidence": "low",
+        "verdict": "Demanda de modelos BIM documentada en el Reino Unido, sin cifra actual equivalente en EE. UU. Encaje parcial: vender la herramienta y la capacitación a su equipo y no prometer la producción de familias.",
+        "evidence": [
+          {
+            "detail": "NBS National BIM Report for Manufacturers (Reino Unido): 71% de los diseñadores dice necesitar que los fabricantes les entreguen objetos BIM.",
+            "source": "https://www.thenbs.com/knowledge/national-bim-report-for-manufacturers-2016"
+          }
+        ],
+        "dimensions": {
+          "growth": {
+            "score": 5,
+            "note": "Sin cifra de crecimiento específica para este segmento en EE. UU.; la demanda de contenido BIM de los especificadores es estable."
+          },
+          "pain": {
+            "score": 6,
+            "note": "En el Reino Unido, 71% de los diseñadores dice necesitar que los fabricantes entreguen objetos BIM (NBS, 2016); no encontramos una cifra equivalente actual en EE. UU."
+          },
+          "budget": {
+            "score": 6,
+            "note": "Fabricantes con catálogos grandes pueden pagar por acelerar la producción de modelos; el paquete es pequeño."
+          },
+          "fit": {
+            "score": 6,
+            "note": "La herramienta y la capacitación aceleran a su equipo; producir las familias como servicio sería otra oferta."
+          },
+          "market": {
+            "score": 6,
+            "note": "Muchos fabricantes pequeños y medianos de producto de construcción, mobiliario e iluminación; fragmentado."
+          },
+          "reach": {
+            "score": 5,
+            "note": "Hay que llegar a marketing o a ventas de especificación; los decisores varían."
+          }
+        }
       }
     }
   ],
   "_methodology": {
-    "updatedAt": "2026-11-07",
     "weights": {
       "growth": 0.2,
       "pain": 0.25,

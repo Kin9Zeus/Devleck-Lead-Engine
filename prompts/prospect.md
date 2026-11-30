@@ -50,6 +50,14 @@ Fuentes que funcionan (combínalas):
   `"<keyword>" "new location" <city> 2026`, noticias locales (bizjournals), anuncios de financiación.
 - Para productos de nicho (ej. joyería con CAD): busca la señal específica (`"custom engagement rings" "CAD" <city>`,
   `"design your own ring" <city>`).
+- Para `claude-revit-bridge` (conecta Claude con Revit y también con AutoCAD y SketchUp): el negocio **debe usar uno de esos
+  tres programas**. Confírmalo con evidencia antes de recomendarlo: vacantes (`"<keyword>" "<city>" Revit|AutoCAD|SketchUp|BIM
+  technician|drafter|modeler` en Indeed/LinkedIn), menciones en su web, portafolio o equipo, o certificaciones de Autodesk.
+  Anota en `analysis.currentTools` cuál usan: Revit es el producto principal; con AutoCAD o SketchUp el alcance se acota
+  con el cliente (no prometas comandos concretos). Si solo usan ArchiCAD, Vectorworks o dibujo a mano, no lo recomiendes
+  (usa otro servicio, ej. `ai-adoption-training`). Los agentes inmobiliarios no modelan: para ese lado busca constructores y
+  desarrolladores. Contacta al socio principal o al líder BIM; el tamaño ideal es 3–60 personas.
+
 
 ## 3. Investigar cada candidato
 
