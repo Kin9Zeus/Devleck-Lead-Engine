@@ -10,7 +10,7 @@ Claude Code researches the web, verifies contact data, qualifies each business a
 and writes the call script and emails. A local dashboard turns the result into a call queue, a color-coded pipeline
 and a follow-up agenda, so reps spend their day selling instead of researching.
 
-[![Version](https://img.shields.io/badge/version-1.1.1-d7ff1f)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.2.0-d7ff1f)](CHANGELOG.md)
 [![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A518-339933?logo=node.js&logoColor=white)](https://nodejs.org)
 [![Claude Code](https://img.shields.io/badge/Powered%20by-Claude%20Code-D97757?logo=anthropic&logoColor=white)](https://claude.com/claude-code)
 [![Dependencies](https://img.shields.io/badge/npm%20dependencies-0-d7ff1f)](package.json)
@@ -223,7 +223,7 @@ and the 1–5 priority that boosts lead scores is derived from it.
 | Reachability | 10% | How easy is it to reach the decision maker by phone? |
 
 <details>
-<summary><b>Current ranking (calibrated November 2026)</b></summary>
+<summary><b>Current ranking (calibrated with cited market data)</b></summary>
 
 | Niche | Potential | Why |
 |---|---:|---|
@@ -235,7 +235,8 @@ and the 1–5 priority that boosts lead scores is derived from it.
 | Wholesale distribution | **71** | Small distributors still take most orders by phone and email |
 | Engineering firms | **70** | 11-month median backlog; only 11% of small firms have an AI policy |
 | Property management | 68 | ~335k companies; 24/7 maintenance calls |
-| … | | 26 niches in total, down to residential solar (**43**) after the 25D tax-credit expiration |
+| Architecture firms & design studios | 61 | Best catalog fit (Claude × Revit Bridge), but the AIA billings index is still below 50 |
+| … | | 31 niches in total, down to residential solar (**43**) after the 25D tax-credit expiration |
 
 Full scores, notes and sources: [`config/niches.json`](config/niches.json) and the **Nichos** screen. `/nichos` re-runs the research with the same rubric,
 and the score is computed from the dimensions rather than taken from the model, so analyses stay comparable over time.
@@ -251,6 +252,7 @@ Reference pricing for a senior engineering team based in Colombia selling to US 
 | Back-Office Process Automation | $1,500 – 6,000 per automation |
 | **AI Adoption Training & Coaching** *(new, every niche)* | $90 – 150/h · half-day workshop $900 – 1,800 · 4–8 week program $2,500 – 8,000 |
 | Website Rebuild — Performance, SEO & Conversion | $1,200 – 4,500 |
+| **Claude × Revit Bridge — AI Modeling for Revit, AutoCAD & SketchUp** *(new)* | $1,000 (1–3 people) · $2,000 (4–10) · $3,000 (11–30), 5-day team training included · optional support $250 – 900/mo |
 | AI Jewelry Design Studio (Claude + Blender / AutoCAD) | $2,500 – 7,500 + $200 – 450/mo |
 | Private AI Assistant over Company Documents | $3,500 – 14,000 + $150 – 400/mo |
 | Reviews & Customer Sentiment Intelligence | $1,500 – 4,500 + $150 – 350/mo |
@@ -262,7 +264,7 @@ Reference pricing for a senior engineering team based in Colombia selling to US 
 
 ## Features
 
-**Prospecting** · targeted searches by niche, product, states, cities, company size and buying signals · free-text niches · chains, duplicates and the blocklist excluded · incremental batch saving.
+**Prospecting** · targeted searches by niche, product, states, cities, company size and buying signals · free-text niches · **one-click search across every niche related to a product** (leads are split by how well the product fits each niche) · chains, duplicates and the blocklist excluded · incremental batch saving.
 
 **Market intelligence** · calibrated, evidence-backed niche potential with a confidence level · `/nichos` re-analysis with the same rubric · suggested new niches.
 
