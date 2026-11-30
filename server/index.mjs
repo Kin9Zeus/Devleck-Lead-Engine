@@ -8,6 +8,7 @@ import {
 } from '../lib/store.mjs';
 import { STATUSES, computeScore, removeLeads, restoreLeads } from '../lib/leads.mjs';
 import { localTimeInfo } from '../lib/normalize.mjs';
+import { relatedNiches, allocateQuotas, expandRelatedParams } from '../lib/niches.mjs';
 import { decorate, migrateLead, applyLeadUpdate, EditError, STAGES, GROUPS, INTEREST } from '../lib/pipeline.mjs';
 import { runs, getClaudeVersion, findClaude } from './runner.mjs';
 
@@ -177,13 +178,27 @@ route('POST', '/api/leads/restore', async (req) => {
 
 route('GET', '/api/insights', async () => readJson(INSIGHTS_FILE, null));
 
+// Nichos donde encaja un producto/servicio y cómo se repartirían N leads entre ellos (vista previa del formulario de búsqueda).
+route('GET', '/api/related-niches', async (req, res, p, url) => {
+  const cfg = loadAllConfig();
+  const r = relatedNiches(cfg, url.searchParams.get('service') || '');
+  if (!r.service) throw new HttpError(404, 'Servicio no encontrado');
+  const count = Math.max(1, Math.min(60, Math.floor(Number(url.searchParams.get('count'))) || 10));
+  const quotas = allocateQuotas(r.niches, count);
+  return {
+    service: r.service.id, total: r.total, capped: r.capped, allNiches: !!r.service.allNiches,
+    niches: r.niches.map((n) => ({ id: n.id, name: n.name, priority: n.priority, potential: n.potential?.score ?? null, quota: quotas[n.id] })),
+  };
+});
+
 route('GET', '/api/runs', async () => runs.list().slice(0, 50));
 route('POST', '/api/runs', async (req) => {
   const body = await readBody(req);
   if (!['prospect', 'niches', 'call-prep'].includes(body.type)) throw new HttpError(400, 'Tipo de ejecución inválido');
   if (!loadSettings().workerId) throw new HttpError(400, 'Configura tu perfil (Configuración) antes de lanzar búsquedas.');
   try {
-    return runs.start(body.type, body.params || {});
+    const params = body.type === 'prospect' ? expandRelatedParams(body.params || {}, loadAllConfig()) : body.params || {};
+    return runs.start(body.type, params);
   } catch (err) {
     throw new HttpError(400, err.message);
   }

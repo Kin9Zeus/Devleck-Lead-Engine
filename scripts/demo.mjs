@@ -80,6 +80,10 @@ function seed() {
     { name: 'Silverleaf Home Care', interest: 5, notes: [{ id: 'N5', at: iso(-3 * 24 * HOUR), by: 'Alex Rivera', text: 'Firmó la fase 1 (agendamiento de cuidadoras). Interesada en el programa de capacitación en IA para su equipo administrativo.' }], niche: 'home-health', category: 'Home care agency', city: 'Orlando', state: 'FL', area: '407', svc: 'process-automation', dm: ['Angela Brooks', 'Administrator'], scores: [8, 7, 7, 7, 7], deal: [3500, 6000], rating: 4.8, reviews: 112, status: 'won',
       summary: 'Home care agency scheduling 80+ caregivers with spreadsheets.', pains: ['Caregiver scheduling on spreadsheets'],
       signals: [['hiring', 'Constant caregiver hiring']], angle: 'Automated caregiver scheduling and compliance paperwork.', why: 'Scheduling 80+ caregivers manually is error-prone and costly.' },
+    { name: 'Northgate Architects', niche: 'architecture-firms', category: 'Architecture firm', city: 'Denver', state: 'CO', area: '303', svc: 'claude-revit-bridge', sec: ['ai-adoption-training'], dm: ['Priya Raman', 'Principal'], scores: [9, 8, 7, 6, 7], deal: [6500, 12000], rating: 4.8, reviews: 37, status: 'new', interest: 2,
+      summary: 'Residential and small commercial architecture studio (about 12 people) that models in Revit.', pains: ['Repetitive modeling and sheet production', 'Custom furniture families built by hand'],
+      signals: [['hiring', 'Open post for a Revit / BIM technician'], ['tech', 'Portfolio and team page mention a Revit-based workflow']],
+      angle: 'Let the team describe a project in plain language and have Revit build it — and train everyone to use it in under five days.', why: 'A Revit technician opening plus a busy portfolio of residential work point to modeling hours as the bottleneck; the tool and the 5-day training attack exactly that.' },
   ];
 
   const leads = specs.map((s, i) => {
@@ -93,8 +97,8 @@ function seed() {
         decisionMakers: s.dm.length ? [{ name: s.dm[0], title: s.dm[1], source: `https://${domain}/about` }] : [],
       },
       analysis: { summary: s.summary, painPoints: s.pains, signals: s.signals.map(([type, detail]) => ({ type, detail, source: `https://${domain}` })), digitalMaturity: i % 3 === 0 ? 'low' : 'medium',
-        currentTools: s.niche === 'jewelry-stores' ? ['Shopify', 'Rhino (outsourced)'] : [], websiteIssues: i % 2 ? ['No online booking', 'Slow on mobile'] : ['Copyright 2019 in footer'] },
-      recommendation: { serviceId: s.svc, secondaryServiceIds: ['web-performance-seo'], why: s.why, angle: s.angle, estimatedDeal: { min: s.deal[0], max: s.deal[1] },
+        currentTools: s.niche === 'jewelry-stores' ? ['Shopify', 'Rhino (outsourced)'] : s.niche === 'architecture-firms' ? ['Revit', 'AutoCAD'] : [], websiteIssues: i % 2 ? ['No online booking', 'Slow on mobile'] : ['Copyright 2019 in footer'] },
+      recommendation: { serviceId: s.svc, secondaryServiceIds: s.sec || ['web-performance-seo'], why: s.why, angle: s.angle, estimatedDeal: { min: s.deal[0], max: s.deal[1] },
         roi: 'Recovering 2–3 customers a month covers the investment within the first quarter.' },
       outreach: {
         callOpener: `Hi, this is {repName} with Devleck — we build automation and AI tools for ${config.niches.items.find((n) => n.id === s.niche)?.name.toLowerCase() || 'businesses like yours'}. ${s.angle} Do you have 30 seconds for me to explain why I called you specifically?`,

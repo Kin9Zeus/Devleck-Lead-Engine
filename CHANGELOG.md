@@ -1,5 +1,27 @@
 # Changelog
 
+## v1.2.0 — 2026-11-30
+
+### Nuevo producto: Claude × Revit Bridge
+- **ClaudeRevitBridge** entra al catálogo (`claude-revit-bridge`): conecta Claude Code con Revit 2025/2026/2027 para modelar en lenguaje natural — viviendas y estructuras desde un prompt, planos y PDF a modelos 3D, familias paramétricas desde ficha técnica, foto o modelo 3D de Meshy AI, medidas exactas, texturas, informes BIM y auditorías. El mismo enfoque se ofrece para **AutoCAD y SketchUp**, con el alcance acordado con cada cliente.
+- Se vende como **instalación + clases personalizadas de 5 días para todo el equipo**, a precio fijo por paquete: 1–3 personas USD 1.000, 4–10 USD 2.000 y 11–30 USD 3.000, con soporte mensual opcional (USD 250–900). Sin licencia del add-in; el software de diseño y la cuenta de Claude los paga el cliente.
+- La guía de ventas incluye el plan día por día, demo gratis con el croquis o PDF del prospecto, ROI con fórmula, objeciones (calidad, confidencialidad, tiempo, riesgo de dañar el modelo) y banderas rojas: lo que está «en validación» (IFC/PDF, auditoría, choques) no se promete como listo.
+- El prompt de prospección exige evidencia de que el negocio usa Revit, AutoCAD o SketchUp antes de recomendarlo.
+
+### Nichos nuevos (31 en total)
+- **Firmas de arquitectura y estudios de diseño** (61), **Estudios de diseño interior y exterior** (59), **Constructores y desarrolladores de vivienda** (58), **Fabricantes de producto de construcción y mobiliario** (57) y **Firmas de remodelación y diseño-construcción** (57), calibrados con la misma rúbrica y fuentes citadas (AIA/Deltek ABI, ASID, NAHB, Harvard JCHS, NBS).
+- Ajustes sin perder datos: *Engineering firms* ahora apunta a ingeniería civil, estructural y MEP (la arquitectura tiene su propio nicho) y *Construction* y *Real estate* quedan con notas sobre cuándo encaja Revit Bridge (solo equipos BIM/VDC y desarrolladores, no agentes).
+- Se quitaron las fechas de calibración de las fichas y del encabezado de Nichos: cada cifra conserva su fuente y periodo, pero la pantalla ya no muestra una fecha que pueda verse vieja.
+
+### Prospectar en todos los nichos de un producto
+- En **Prospectar**, al elegir un producto aparece la opción **★ Todos los nichos relacionados con el producto elegido**: una sola búsqueda reparte los leads entre los nichos donde encaja (más en los de mejor encaje, al menos 1 por nicho) y la vista previa muestra la cuota de cada uno. Funciona con cualquier producto del catálogo; los que aplican a todos los nichos usan los 12 de mayor potencial.
+- Nuevo comando `node scripts/cli.mjs related <servicio> --count N` para el modo interactivo de Claude Code, y la API `GET /api/related-niches`.
+
+### Interfaz y documentación
+- Los chips con nombres largos de servicios se parten en varias líneas en vez de ensanchar la página.
+- El modo demo incluye una firma de arquitectura de ejemplo (Northgate Architects).
+- La guía PDF del equipo (22 páginas) explica ahora cómo eliminar leads, la búsqueda por nichos relacionados y el producto nuevo.
+
 ## v1.1.1 — 2026-11-07
 
 ### Eliminar leads

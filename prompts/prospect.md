@@ -14,6 +14,7 @@ Los parámetros de esta búsqueda vienen en el mensaje (JSON o texto libre). Cam
 | Campo | Significado | Si falta |
 |---|---|---|
 | `niche` | id de `config/niches.json` o un nicho libre (ej. "bridal boutiques") | Elige el nicho activo de mayor prioridad que encaje con `serviceFocus`, o el de mayor `opportunityScore` en `workspace/niche-insights.json` |
+| `nicheScope` / `niches` / `nicheQuotas` | `nicheScope: "related"` = buscar en todos los nichos relacionados con `serviceFocus`; `niches` son los ids y `nicheQuotas` los leads objetivo por nicho (ver «Búsqueda en varios nichos») | — (un solo nicho) |
 | `serviceFocus` | id del servicio/producto a vender (ej. `ai-jewelry-design-studio`) | Recomienda el que mejor encaje con cada negocio |
 | `states` / `cities` | Territorio | Usa el territorio del trabajador (`brief`); si no hay, elige 2–3 metros grandes con alta densidad del nicho |
 | `count` | Nº de leads a entregar | 10 |
@@ -50,6 +51,26 @@ Fuentes que funcionan (combínalas):
   `"<keyword>" "new location" <city> 2026`, noticias locales (bizjournals), anuncios de financiación.
 - Para productos de nicho (ej. joyería con CAD): busca la señal específica (`"custom engagement rings" "CAD" <city>`,
   `"design your own ring" <city>`).
+- Para `claude-revit-bridge` (conecta Claude con Revit y también con AutoCAD y SketchUp): el negocio **debe usar uno de esos
+  tres programas**. Confírmalo con evidencia antes de recomendarlo: vacantes (`"<keyword>" "<city>" Revit|AutoCAD|SketchUp|BIM
+  technician|drafter|modeler` en Indeed/LinkedIn), menciones en su web, portafolio o equipo, o certificaciones de Autodesk.
+  Anota en `analysis.currentTools` cuál usan: Revit es el producto principal; con AutoCAD o SketchUp el alcance se acota
+  con el cliente (no prometas comandos concretos). Si solo usan ArchiCAD, Vectorworks o dibujo a mano, no lo recomiendes
+  (usa otro servicio, ej. `ai-adoption-training`). Los agentes inmobiliarios no modelan: para ese lado busca constructores y
+  desarrolladores. Contacta al socio principal o al líder BIM; el tamaño ideal es 3–60 personas.
+
+### Búsqueda en varios nichos (`nicheScope: "related"`)
+
+Si los parámetros traen `niches` (lista de ids) y `nicheQuotas` (leads objetivo por nicho), la búsqueda cubre **todos los
+nichos relacionados con el producto `serviceFocus`** en una sola ejecución:
+- Trabaja nicho por nicho en el orden dado (de mayor a menor relevancia) y guarda lotes por nicho.
+- Cada lead lleva en `business.niche` el id del nicho real del negocio, y el servicio principal es `serviceFocus`.
+- Las cuotas son metas: si un nicho no da candidatos de calidad en el territorio, pasa lo que falta al siguiente de la
+  lista; nunca rellenes con leads mediocres para cumplir la cuota.
+- Antes de cada nicho ejecuta `node scripts/cli.mjs known --niche <id>`.
+- Al final informa cuántos leads salieron por nicho frente a la cuota.
+- Si recibes `nicheScope: "related"` sin `niches` (modo interactivo), obtén la lista con
+  `node scripts/cli.mjs related <serviceFocus> --count <count>`.
 
 ## 3. Investigar cada candidato
 

@@ -18,7 +18,7 @@ Si el usuario pide algo equivalente en lenguaje natural ("búscame 10 joyerías 
   **No modifiques `config/` salvo con `/nuevo-servicio` o si el usuario lo pide explícitamente.**
 - `workspace/` — datos locales de cada trabajador (no se suben a git): `leads.json`, `inbox/` (lotes para ingerir),
   `runs/` (registros de búsquedas lanzadas desde la interfaz), `settings.json`, `niche-insights.json`.
-- `scripts/cli.mjs` — única vía para escribir leads: `brief`, `known`, `validate`, `ingest`, `insights`, `lead`, `set-status`, `stats`.
+- `scripts/cli.mjs` — única vía para escribir leads: `brief`, `known`, `validate`, `ingest`, `insights`, `lead`, `set-status`, `stats`, `related` (nichos relacionados con un producto).
   **Nunca edites `workspace/leads.json` a mano.**
 - `server/` + `ui/` — interfaz web local (`npm start` → http://localhost:4600). Node sin dependencias.
 - `lib/` — normalización, validación, deduplicación y puntaje (`leads.mjs`); embudo, cercanía al sí, tareas, ediciones
